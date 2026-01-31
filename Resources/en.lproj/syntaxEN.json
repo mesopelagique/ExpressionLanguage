@@ -1,0 +1,880 @@
+{
+	"_method_": {},
+	"cs.exl": {
+		"Expression": {
+			"new()": {
+				"Syntax": "**.new**( *grammar* : cs.exl.Grammar; *ast* : Object )",
+				"Params": [
+					[
+						"grammar",
+						"cs.exl.Grammar",
+						"->"
+					],
+					[
+						"ast",
+						"Object",
+						"->"
+					]
+				],
+				"Summary": ""
+			}
+		},
+		"Jexl": {
+			"new()": {
+				"Syntax": "**.new**()",
+				"Params": [],
+				"Summary": ""
+			}
+		},
+		"Grammar": {
+			"new()": {
+				"Syntax": "**.new**()",
+				"Params": [],
+				"Summary": ""
+			}
+		},
+		"Parser": {
+			"new()": {
+				"Syntax": "**.new**( *grammar* : cs.exl.Grammar; *prefix* : Text; *stopMap* : Object )",
+				"Params": [
+					[
+						"grammar",
+						"cs.exl.Grammar",
+						"->"
+					],
+					[
+						"prefix",
+						"Text",
+						"->"
+					],
+					[
+						"stopMap",
+						"Object",
+						"->"
+					]
+				],
+				"Summary": ""
+			}
+		},
+		"Lexer": {
+			"new()": {
+				"Syntax": "**.new**( *grammar* : cs.exl.Grammar )",
+				"Params": [
+					[
+						"grammar",
+						"cs.exl.Grammar",
+						"->"
+					]
+				],
+				"Summary": ""
+			}
+		},
+		"Evaluator": {
+			"new()": {
+				"Syntax": "**.new**( *grammar* : cs.exl.Grammar; *context* : Object; *relativeContext* : Variant )",
+				"Params": [
+					[
+						"grammar",
+						"cs.exl.Grammar",
+						"->"
+					],
+					[
+						"context",
+						"Object",
+						"->"
+					],
+					[
+						"relativeContext",
+						"Variant",
+						"->"
+					]
+				],
+				"Summary": ""
+			}
+		},
+		"EvaluatorWrapper": {
+			"new()": {
+				"Syntax": "**.new**( *evaluator* : cs.exl.Evaluator; *ast* : Object )",
+				"Params": [
+					[
+						"evaluator",
+						"cs.exl.Evaluator",
+						"->"
+					],
+					[
+						"ast",
+						"Object",
+						"->"
+					]
+				],
+				"Summary": ""
+			}
+		}
+	},
+	"Expression": {
+		"eval()": {
+			"Syntax": "**.eval**( *context* : Object ) : Variant",
+			"Params": [
+				[
+					"context",
+					"Object",
+					"->"
+				],
+				[
+					"",
+					"Variant",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"ast": {
+			"Syntax": "ast : Object"
+		},
+		"grammar": {
+			"Syntax": "grammar : cs.exl.Grammar"
+		}
+	},
+	"Jexl": {
+		"compile()": {
+			"Syntax": "**.compile**( *expression* : Text ) : cs.exl.Expression",
+			"Params": [
+				[
+					"expression",
+					"Text",
+					"->"
+				],
+				[
+					"",
+					"cs.exl.Expression",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"addFunction()": {
+			"Syntax": "**.addFunction**( *name* : Text; *func* : Object )",
+			"Params": [
+				[
+					"name",
+					"Text",
+					"->"
+				],
+				[
+					"func",
+					"Object",
+					"->"
+				]
+			],
+			"Summary": ""
+		},
+		"addUnaryOp()": {
+			"Syntax": "**.addUnaryOp**( *op* : Text; *eval* : Object )",
+			"Params": [
+				[
+					"op",
+					"Text",
+					"->"
+				],
+				[
+					"eval",
+					"Object",
+					"->"
+				]
+			],
+			"Summary": ""
+		},
+		"addTransform()": {
+			"Syntax": "**.addTransform**( *name* : Text; *func* : Object )",
+			"Params": [
+				[
+					"name",
+					"Text",
+					"->"
+				],
+				[
+					"func",
+					"Object",
+					"->"
+				]
+			],
+			"Summary": ""
+		},
+		"eval()": {
+			"Syntax": "**.eval**( *expression* : Text; *context* : Object ) : Variant",
+			"Params": [
+				[
+					"expression",
+					"Text",
+					"->"
+				],
+				[
+					"context",
+					"Object",
+					"->"
+				],
+				[
+					"",
+					"Variant",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"addBinaryOp()": {
+			"Syntax": "**.addBinaryOp**( *op* : Text; *precedence* : Integer; *eval* : Object; *evalOnDemand* : Boolean )",
+			"Params": [
+				[
+					"op",
+					"Text",
+					"->"
+				],
+				[
+					"precedence",
+					"Integer",
+					"->"
+				],
+				[
+					"eval",
+					"Object",
+					"->"
+				],
+				[
+					"evalOnDemand",
+					"Boolean",
+					"->"
+				]
+			],
+			"Summary": ""
+		},
+		"grammar": {
+			"Syntax": "grammar : cs.exl.Grammar"
+		}
+	},
+	"Grammar": {
+		"addUnaryOp()": {
+			"Syntax": "**.addUnaryOp**( *op* : Text; *eval* : Object )",
+			"Params": [
+				[
+					"op",
+					"Text",
+					"->"
+				],
+				[
+					"eval",
+					"Object",
+					"->"
+				]
+			],
+			"Summary": ""
+		},
+		"addBinaryOp()": {
+			"Syntax": "**.addBinaryOp**( *op* : Text; *precedence* : Integer; *eval* : Object; *evalOnDemand* : Boolean )",
+			"Params": [
+				[
+					"op",
+					"Text",
+					"->"
+				],
+				[
+					"precedence",
+					"Integer",
+					"->"
+				],
+				[
+					"eval",
+					"Object",
+					"->"
+				],
+				[
+					"evalOnDemand",
+					"Boolean",
+					"->"
+				]
+			],
+			"Summary": ""
+		},
+		"inOperator()": {
+			"Syntax": "**.inOperator**( *left* : Variant; *right* : Variant ) : Boolean",
+			"Params": [
+				[
+					"left",
+					"Variant",
+					"->"
+				],
+				[
+					"right",
+					"Variant",
+					"->"
+				],
+				[
+					"",
+					"Boolean",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"transforms": {
+			"Syntax": "transforms : Object"
+		},
+		"functions": {
+			"Syntax": "functions : Object"
+		},
+		"elements": {
+			"Syntax": "elements : Object"
+		}
+	},
+	"Parser": {
+		"unaryOp()": {
+			"Syntax": "**.unaryOp**( *token* : Object )",
+			"Params": [
+				[
+					"token",
+					"Object",
+					"->"
+				]
+			],
+			"Summary": ""
+		},
+		"transform()": {
+			"Syntax": "**.transform**( *token* : Object )",
+			"Params": [
+				[
+					"token",
+					"Object",
+					"->"
+				]
+			],
+			"Summary": ""
+		},
+		"ternaryStart()": {
+			"Syntax": "**.ternaryStart**()",
+			"Params": [],
+			"Summary": ""
+		},
+		"ternaryMid()": {
+			"Syntax": "**.ternaryMid**( *ast* : Object )",
+			"Params": [
+				[
+					"ast",
+					"Object",
+					"->"
+				]
+			],
+			"Summary": ""
+		},
+		"literal()": {
+			"Syntax": "**.literal**( *token* : Object )",
+			"Params": [
+				[
+					"token",
+					"Object",
+					"->"
+				]
+			],
+			"Summary": ""
+		},
+		"argVal()": {
+			"Syntax": "**.argVal**( *ast* : Object )",
+			"Params": [
+				[
+					"ast",
+					"Object",
+					"->"
+				]
+			],
+			"Summary": ""
+		},
+		"ternaryEnd()": {
+			"Syntax": "**.ternaryEnd**( *ast* : Object )",
+			"Params": [
+				[
+					"ast",
+					"Object",
+					"->"
+				]
+			],
+			"Summary": ""
+		},
+		"subExpression()": {
+			"Syntax": "**.subExpression**( *ast* : Object )",
+			"Params": [
+				[
+					"ast",
+					"Object",
+					"->"
+				]
+			],
+			"Summary": ""
+		},
+		"objVal()": {
+			"Syntax": "**.objVal**( *ast* : Object )",
+			"Params": [
+				[
+					"ast",
+					"Object",
+					"->"
+				]
+			],
+			"Summary": ""
+		},
+		"objKey()": {
+			"Syntax": "**.objKey**( *token* : Object )",
+			"Params": [
+				[
+					"token",
+					"Object",
+					"->"
+				]
+			],
+			"Summary": ""
+		},
+		"functionCall()": {
+			"Syntax": "**.functionCall**()",
+			"Params": [],
+			"Summary": ""
+		},
+		"arrayStart()": {
+			"Syntax": "**.arrayStart**()",
+			"Params": [],
+			"Summary": ""
+		},
+		"objStart()": {
+			"Syntax": "**.objStart**()",
+			"Params": [],
+			"Summary": ""
+		},
+		"h_filter()": {
+			"Syntax": "**.h_filter**( *ast* : Object )",
+			"Params": [
+				[
+					"ast",
+					"Object",
+					"->"
+				]
+			],
+			"Summary": ""
+		},
+		"dot()": {
+			"Syntax": "**.dot**( *token* : Object )",
+			"Params": [
+				[
+					"token",
+					"Object",
+					"->"
+				]
+			],
+			"Summary": ""
+		},
+		"binaryOp()": {
+			"Syntax": "**.binaryOp**( *token* : Object )",
+			"Params": [
+				[
+					"token",
+					"Object",
+					"->"
+				]
+			],
+			"Summary": ""
+		},
+		"complete()": {
+			"Syntax": "**.complete**() : Object",
+			"Params": [
+				[
+					"",
+					"Object",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"identifier()": {
+			"Syntax": "**.identifier**( *token* : Object )",
+			"Params": [
+				[
+					"token",
+					"Object",
+					"->"
+				]
+			],
+			"Summary": ""
+		},
+		"arrayVal()": {
+			"Syntax": "**.arrayVal**( *ast* : Object )",
+			"Params": [
+				[
+					"ast",
+					"Object",
+					"->"
+				]
+			],
+			"Summary": ""
+		},
+		"addTokens()": {
+			"Syntax": "**.addTokens**( *tokens* : Collection )",
+			"Params": [
+				[
+					"tokens",
+					"Collection",
+					"->"
+				]
+			],
+			"Summary": ""
+		},
+		"addToken()": {
+			"Syntax": "**.addToken**( *token* : Object ) : Variant",
+			"Params": [
+				[
+					"token",
+					"Object",
+					"->"
+				],
+				[
+					"",
+					"Variant",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"nextIdentRelative": {
+			"Syntax": "nextIdentRelative : Boolean"
+		},
+		"states": {
+			"Syntax": "states : Object"
+		},
+		"parentStop": {
+			"Syntax": "parentStop : Boolean"
+		},
+		"nextIdentEncapsulate": {
+			"Syntax": "nextIdentEncapsulate : Boolean"
+		},
+		"stopMap": {
+			"Syntax": "stopMap : Object"
+		},
+		"curObjKey": {
+			"Syntax": "curObjKey : Text"
+		},
+		"relative": {
+			"Syntax": "relative : Boolean"
+		},
+		"tree": {
+			"Syntax": "tree : Object"
+		},
+		"cursor": {
+			"Syntax": "cursor : Object"
+		},
+		"state": {
+			"Syntax": "state : Text"
+		},
+		"grammar": {
+			"Syntax": "grammar : cs.exl.Grammar"
+		},
+		"subParser": {
+			"Syntax": "subParser : cs.exl.Parser"
+		},
+		"exprStr": {
+			"Syntax": "exprStr : Text"
+		}
+	},
+	"Lexer": {
+		"tokenize()": {
+			"Syntax": "**.tokenize**( *str* : Text ) : Collection",
+			"Params": [
+				[
+					"str",
+					"Text",
+					"->"
+				],
+				[
+					"",
+					"Collection",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"getElements()": {
+			"Syntax": "**.getElements**( *str* : Text ) : Collection",
+			"Params": [
+				[
+					"str",
+					"Text",
+					"->"
+				],
+				[
+					"",
+					"Collection",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"getTokens()": {
+			"Syntax": "**.getTokens**( *elements* : Collection ) : Collection",
+			"Params": [
+				[
+					"elements",
+					"Collection",
+					"->"
+				],
+				[
+					"",
+					"Collection",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"splitRegex": {
+			"Syntax": "splitRegex : Text"
+		},
+		"minusNegatesAfter": {
+			"Syntax": "minusNegatesAfter : Collection"
+		},
+		"postOpRegexElems": {
+			"Syntax": "postOpRegexElems : Collection"
+		},
+		"whitespaceRegex": {
+			"Syntax": "whitespaceRegex : Text"
+		},
+		"escEscRegex": {
+			"Syntax": "escEscRegex : Text"
+		},
+		"preOpRegexElems": {
+			"Syntax": "preOpRegexElems : Collection"
+		},
+		"numericRegex": {
+			"Syntax": "numericRegex : Text"
+		},
+		"identRegex": {
+			"Syntax": "identRegex : Text"
+		},
+		"grammar": {
+			"Syntax": "grammar : cs.exl.Grammar"
+		}
+	},
+	"Evaluator": {
+		"FunctionCall()": {
+			"Syntax": "**.FunctionCall**( *ast* : Object ) : Variant",
+			"Params": [
+				[
+					"ast",
+					"Object",
+					"->"
+				],
+				[
+					"",
+					"Variant",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"evalArray()": {
+			"Syntax": "**.evalArray**( *arr* : Collection ) : Collection",
+			"Params": [
+				[
+					"arr",
+					"Collection",
+					"->"
+				],
+				[
+					"",
+					"Collection",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"ConditionalExpression()": {
+			"Syntax": "**.ConditionalExpression**( *ast* : Object ) : Variant",
+			"Params": [
+				[
+					"ast",
+					"Object",
+					"->"
+				],
+				[
+					"",
+					"Variant",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"Identifier()": {
+			"Syntax": "**.Identifier**( *ast* : Object ) : Variant",
+			"Params": [
+				[
+					"ast",
+					"Object",
+					"->"
+				],
+				[
+					"",
+					"Variant",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"FilterExpression()": {
+			"Syntax": "**.FilterExpression**( *ast* : Object ) : Variant",
+			"Params": [
+				[
+					"ast",
+					"Object",
+					"->"
+				],
+				[
+					"",
+					"Variant",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"evalMap()": {
+			"Syntax": "**.evalMap**( *map* : Object ) : Object",
+			"Params": [
+				[
+					"map",
+					"Object",
+					"->"
+				],
+				[
+					"",
+					"Object",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"Literal()": {
+			"Syntax": "**.Literal**( *ast* : Object ) : Variant",
+			"Params": [
+				[
+					"ast",
+					"Object",
+					"->"
+				],
+				[
+					"",
+					"Variant",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"BinaryExpression()": {
+			"Syntax": "**.BinaryExpression**( *ast* : Object ) : Variant",
+			"Params": [
+				[
+					"ast",
+					"Object",
+					"->"
+				],
+				[
+					"",
+					"Variant",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"ArrayLiteral()": {
+			"Syntax": "**.ArrayLiteral**( *ast* : Object ) : Collection",
+			"Params": [
+				[
+					"ast",
+					"Object",
+					"->"
+				],
+				[
+					"",
+					"Collection",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"UnaryExpression()": {
+			"Syntax": "**.UnaryExpression**( *ast* : Object ) : Variant",
+			"Params": [
+				[
+					"ast",
+					"Object",
+					"->"
+				],
+				[
+					"",
+					"Variant",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"ObjectLiteral()": {
+			"Syntax": "**.ObjectLiteral**( *ast* : Object ) : Object",
+			"Params": [
+				[
+					"ast",
+					"Object",
+					"->"
+				],
+				[
+					"",
+					"Object",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"eval()": {
+			"Syntax": "**.eval**( *ast* : Object ) : Variant",
+			"Params": [
+				[
+					"ast",
+					"Object",
+					"->"
+				],
+				[
+					"",
+					"Variant",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"relContext": {
+			"Syntax": "relContext : Variant"
+		},
+		"context": {
+			"Syntax": "context : Object"
+		},
+		"grammar": {
+			"Syntax": "grammar : cs.exl.Grammar"
+		}
+	},
+	"EvaluatorWrapper": {
+		"eval()": {
+			"Syntax": "**.eval**() : Variant",
+			"Params": [
+				[
+					"",
+					"Variant",
+					"<-"
+				]
+			],
+			"Summary": ""
+		},
+		"ast": {
+			"Syntax": "ast : Object"
+		},
+		"evaluator": {
+			"Syntax": "evaluator : cs.exl.Evaluator"
+		}
+	}
+}
